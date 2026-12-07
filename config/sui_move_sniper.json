@@ -1,0 +1,7 @@
+{
+  "package": "sui-move-sniper",
+  "target": "Sui Move",
+  "version": "v1.5.0",
+  "arch": "x86_64",
+  "salt": "1130cc"
+}
