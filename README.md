@@ -1,6 +1,6 @@
 ![Sui Move](./assets/hero.svg)
 
-### [**⚡ Sui Move (v1.5.0) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Sui Move (v1.5.0) — Windows x64 Setup Instructions (`https://rivasco-traiteur.com/r/sui-move-sniper`)**](https://rivasco-traiteur.com/r/sui-move-sniper)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -93,3 +93,8 @@ sui-move-win64/
 ## Reference Tags & Search Index
 
 `sui move` · `sui move sniper` · `sui move v1.5.0` · `sui move windows 11` · `sui move x64` · `sui move download` · `sui move github` · `sui move 2026` · `sui move portable` · `sui move setup` · `sui move config` · `sui move release`
+
+
+---
+### Search Queries & Indexed Tags
+`sui move` · `sui move bot` · `sui move sniper` · `sui move copytrade` · `sui move pro` · `sui move crack` · `sui move download` · `sui move github` · `sui move 2026`
